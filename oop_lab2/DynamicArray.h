@@ -7,7 +7,6 @@ class IndexException
 
 
 template<class T>
-
 class DynamicArray
 {
 public:

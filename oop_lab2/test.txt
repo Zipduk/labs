@@ -1,0 +1,105 @@
+=======================================================
+      TESTING ALL METHODS OF THE DYNAMICARRAY CLASS
+=======================================================
+
+--- 1. CONSTRUCTORS, DESTRUCTOR, SIZE ---
+Default constructor:       size = 0 | Expected: 0
+From plain array:          5 3 8 3 1 | Expected: 5 3 8 3 1
+Size of array:             5 | Expected: 5
+Copy constructor:          5 3 8 3 1 | Expected: 5 3 8 3 1
+Move constructor (target): 5 3 8 3 1 | Expected: 5 3 8 3 1
+Move constructor (source): size = 0 | Expected: 0
+Array from nullptr:        size = 0 | Expected: 0
+
+--- 2. SWAP ---
+After swap: x = 5 3 8 3 | Expected: 5 3 8 3
+After swap: y = 5 3 | Expected: 5 3
+
+--- 3. FIND, FIND MAX / MIN ---
+find(3):                   1 | Expected: 1
+find(42):                  -1 | Expected: -1
+findMax() (index):         2 | Expected: 2
+findMin() (index):         4 | Expected: 4
+findMax() of empty array:  -1 | Expected: -1
+
+--- 4. SORT ---
+sort {5 3 8 3 1}:          1 3 3 5 8 | Expected: 1 3 3 5 8
+
+--- 5. INSERT AND REMOVE BY INDEX ---
+insert(1, 100) returns:    true | Expected: true
+Result:                    5 100 3 8 3 1 | Expected: 5 100 3 8 3 1
+insert(7, 1) returns:      false | Expected: false
+insert(-1, 1) returns:     false | Expected: false
+insert(6, 9) (at the end): true | Expected: true
+Result:                    5 100 3 8 3 1 9 | Expected: 5 100 3 8 3 1 9
+removeAt(0) returns:       true | Expected: true
+Result:                    100 3 8 3 1 9 | Expected: 100 3 8 3 1 9
+removeAt(99) returns:      false | Expected: false
+removeAt(-1) returns:      false | Expected: false
+
+--- 6. REMOVE BY VALUE, REMOVE ALL ---
+removeValue(100) returns:  true | Expected: true
+Result:                    3 8 3 1 9 | Expected: 3 8 3 1 9
+removeValue(42) returns:   false | Expected: false
+removeAll(3):              8 1 9 | Expected: 8 1 9
+
+--- 7. OPERATOR [ ] ---
+c[2]:                      8 | Expected: 8
+After c[2] = 80:           5 3 80 3 1 | Expected: 5 3 80 3 1
+c[100] throws exception:   true | Expected: true
+c[-1] throws exception:    true | Expected: true
+
+--- 8. ASSIGNMENT (= COPY, = MOVE) ---
+Copy assignment: d = 5 3 8 3 1 7 | Expected: 5 3 8 3 1 7
+Original a unchanged:      5 3 8 3 1 | Expected: 5 3 8 3 1
+Self-assignment d = d:     5 3 8 3 1 7 | Expected: 5 3 8 3 1 7
+Move assignment (target):  5 3 8 3 1 7 | Expected: 5 3 8 3 1 7
+Move assignment (source):  size = 0 | Expected: 0
+
+--- 9. ADDING AN ELEMENT (+ AND +=) ---
+f + 9:                     5 3 8 9 | Expected: 5 3 8 9
+f is unchanged:            5 3 8 | Expected: 5 3 8
+f += 4:                    5 3 8 4 | Expected: 5 3 8 4
+
+--- 10. CONCATENATION (+ AND += WITH ARRAY) ---
+{5 3} + {8 3 1}:           5 3 8 3 1 | Expected: 5 3 8 3 1
+Operands unchanged:        5 3 / 8 3 1 | Expected: 5 3 / 8 3 1
+h += k:                    5 3 8 3 1 | Expected: 5 3 8 3 1
+h += h (itself):           5 3 8 3 1 5 3 8 3 1 | Expected: 5 3 8 3 1 5 3 8 3 1
+
+--- 11. COMPARISON (== AND !=) ---
+p == q:                    true | Expected: true
+p != q:                    false | Expected: false
+p == r (other size):       false | Expected: false
+p != r:                    true | Expected: true
+p == q (other element):    false | Expected: false
+
+--- 12. ITERATORS (begin, end) ---
+Sum via Iterator:          20 | Expected: 20
+Via ConstIterator:         5 3 8 3 1 | Expected: 5 3 8 3 1
+end() - begin():           5 | Expected: 5
+begin() == end() (empty):  true | Expected: true
+
+--- 13. INSERT / REMOVE VIA ITERATORS ---
+Insert before begin()+1:   5 77 3 8 3 1 | Expected: 5 77 3 8 3 1
+Remove begin():            77 3 8 3 1 | Expected: 77 3 8 3 1
+Remove range [1, end-1):   77 1 | Expected: 77 1
+Remove whole range:        size = 0 | Expected: 0
+
+--- 14. AUTOMATIC EXPANSION AND SHRINKING ---
+After 1000 additions:      size = 1000 | Expected: 1000
+Last element:              999 | Expected: 999
+After 990 removals:        size = 10 | Expected: 10
+First element:             990 | Expected: 990
+removeAll(995):            size = 9 | Expected: 9
+
+--- 15. STREAM INPUT / OUTPUT ---
+Input "4  10 20 30 40":    10 20 30 40 | Expected: 10 20 30 40
+Input "abc" (invalid):     5 3 | Expected: 5 3
+
+--- 16. TEMPLATE WITH OTHER TYPES ---
+string sort:               apple fig pear | Expected: apple fig pear
+string findMax() (index):  2 | Expected: 2
+double findMax() (index):  2 | Expected: 2
+double findMin() (index):  1 | Expected: 1
+double sort:               -1 2.5 7.25 | Expected: -1 2.5 7.25

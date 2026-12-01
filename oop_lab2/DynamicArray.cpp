@@ -403,5 +403,3 @@ void DynamicArray<T>::changeCapacity(int newCapacity)
     data_ = newData;
     capacity_ = newCapacity;
 }
-
-#endif
