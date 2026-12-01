@@ -7,6 +7,7 @@ class IndexException
 
 
 template<class T>
+
 class DynamicArray
 {
 public:
@@ -92,8 +93,3 @@ private:
 
     void changeCapacity(int newCapacity);
 };
-
-
-#include "DynamicArray.cpp"
-
-#endif
