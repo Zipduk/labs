@@ -15,19 +15,6 @@
     </Filter>
   </ItemGroup>
   <ItemGroup>
-    <ClInclude Include="..\..\..\..\Downloads\shell_sort.h">
-      <Filter>Исходные файлы</Filter>
-    </ClInclude>
-  </ItemGroup>
-  <ItemGroup>
-    <ClCompile Include="..\..\..\..\Downloads\shell_sort.cpp">
-      <Filter>Исходные файлы</Filter>
-    </ClCompile>
-    <ClCompile Include="..\..\..\..\Downloads\main.cpp">
-      <Filter>Исходные файлы</Filter>
-    </ClCompile>
-  </ItemGroup>
-  <ItemGroup>
     <Text Include="data\arr_1000000_100000.txt" />
     <Text Include="data\arr_10000_1000.txt" />
     <Text Include="data\arr_10000_100000.txt" />
@@ -37,5 +24,18 @@
     <Text Include="data\arr_1000000_10.txt" />
     <Text Include="data\arr_1000000_1000.txt" />
     <Text Include="data\arr_10000_10.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="shell_sort.h">
+      <Filter>Исходные файлы</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="main.cpp">
+      <Filter>Исходные файлы</Filter>
+    </ClCompile>
+    <ClCompile Include="shell_sort.cpp">
+      <Filter>Исходные файлы</Filter>
+    </ClCompile>
   </ItemGroup>
 </Project>

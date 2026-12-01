@@ -18,12 +18,12 @@
     <ClCompile Include="Solution.cpp">
       <Filter>Исходные файлы</Filter>
     </ClCompile>
-    <ClCompile Include="Vec.cpp">
+    <ClCompile Include="DynamicArray.cpp">
       <Filter>Исходные файлы</Filter>
     </ClCompile>
   </ItemGroup>
   <ItemGroup>
-    <ClInclude Include="Vec.h">
+    <ClInclude Include="DynamicArray.h">
       <Filter>Исходные файлы</Filter>
     </ClInclude>
   </ItemGroup>
