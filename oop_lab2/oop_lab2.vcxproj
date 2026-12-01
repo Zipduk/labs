@@ -139,11 +139,13 @@
     </Manifest>
   </ItemDefinitionGroup>
   <ItemGroup>
+    <ClCompile Include="DynamicArrayInt.cpp" />
     <ClCompile Include="Solution.cpp" />
     <ClCompile Include="DynamicArray.cpp" />
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="DynamicArray.h" />
+    <ClInclude Include="DynamicArrayInt.h" />
   </ItemGroup>
   <ItemGroup>
     <Text Include="test.txt" />
