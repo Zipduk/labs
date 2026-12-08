@@ -1,0 +1,25 @@
+zerosBv (len=6, weight=0): 000000
+strBv   (len=10, weight=6): 1011001101
+copyBv: 1011001101
+streamBv after >>: 110010
+after swap -> a: 001111, b: 111000
+after b = a -> b: 001111
+strBv[0]=1, strBv[1]=0
+setBit(2) + setBits(5, 3): 0010011100
+invert(0):                 1010011100
+invert() all:              0101100011 (weight=5)
+setAll(true):              1111111111 (weight=10)
+~v1:      0100110011
+v1 & v2:  1000000000
+v1 | v2:  1111111111
+v1 ^ v2:  0111111111
+v1 << 3:  1001100000
+v1 >> 3:  0001011001
+v1 &= v2: 1000000000
+v1 |= v2: 1111111111
+v1 ^= v2: 0111111111
+v1 <<= 9: 0000000000
+v1 >>= 9: 0000000001
+Caught exception as expected: BitVector index out of range
+Enter bit vector (e.g. 101101): 11001
+You entered: 11001 (length=5, weight=3)

@@ -1,0 +1,9 @@
+arr_10000_10.txt | elements: 10001 | avg time: 1.4497 ms | SORTED
+arr_10000_1000.txt | elements: 10001 | avg time: 1.61657 ms | SORTED
+arr_10000_100000.txt | elements: 10001 | avg time: 1.447 ms | SORTED
+arr_100000_10.txt | elements: 100001 | avg time: 13.8224 ms | SORTED
+arr_100000_1000.txt | elements: 100001 | avg time: 16.3342 ms | SORTED
+arr_100000_100000.txt | elements: 100001 | avg time: 14.2443 ms | SORTED
+arr_1000000_10.txt | elements: 1000001 | avg time: 215.047 ms | SORTED
+arr_1000000_1000.txt | elements: 1000001 | avg time: 282.841 ms | SORTED
+arr_1000000_100000.txt | elements: 1000001 | avg time: 399.019 ms | SORTED
