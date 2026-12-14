@@ -1,0 +1,9 @@
+data/arr_10000_10.txt | avg: 0.5083 ms | OK
+data/arr_10000_1000.txt | avg: 1.0295 ms | OK
+data/arr_10000_100000.txt | avg: 1.0224 ms | OK
+data/arr_100000_10.txt | avg: 5.57633 ms | OK
+data/arr_100000_1000.txt | avg: 9.29647 ms | OK
+data/arr_100000_100000.txt | avg: 12.2726 ms | OK
+data/arr_1000000_10.txt | avg: 49.2146 ms | OK
+data/arr_1000000_1000.txt | avg: 70.6767 ms | OK
+data/arr_1000000_100000.txt | avg: 157.772 ms | OK
